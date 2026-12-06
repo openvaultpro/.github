@@ -8,4 +8,4 @@ WordPress AI plugins for alt text, translation and more, plus the pieces Element
 
 Free plugins on wordpress.org: [Cloudflare Turnstile for Elementor Forms](https://wordpress.org/plugins/openvault-human-check-for-elementor-forms/), [reCAPTCHA for Elementor v4 Forms](https://wordpress.org/plugins/openvault-spam-shield-with-recaptcha-for-elementor/), [Mega Menu for Elementor](https://wordpress.org/plugins/openvault-mega-menu-for-elementor/).
 
-[openvault.pro](https://openvault.pro) · [All plugins](https://openvault.pro/plugins) · [X](https://x.com/openvaultpro) · [Bluesky](https://bsky.app/profile/openvaultpro.bsky.social)
+[openvault.pro](https://openvault.pro) · [All plugins](https://openvault.pro/plugins) · [WordPress.org](https://profiles.wordpress.org/openvault/) · [X](https://x.com/openvaultpro) · [Bluesky](https://bsky.app/profile/openvaultpro.bsky.social)
