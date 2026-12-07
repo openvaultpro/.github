@@ -22,7 +22,7 @@ Translate a WPML site with Gemini, Claude or OpenAI and your own key instead of 
 
 ## ✦ Elementor V4 add-ons
 
-Built for the new atomic editor. The first four are free on wordpress.org.
+Built for the new atomic editor. The first five are free on wordpress.org.
 
 <table>
   <tr>
@@ -51,8 +51,8 @@ Built for the new atomic editor. The first four are free on wordpress.org.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://openvault.pro/plugins/openvault-mobile-carousel"><img src="assets/carousel.png" alt="Mobile Carousel" width="100%"></a><br>
-      <b><a href="https://openvault.pro/plugins/openvault-mobile-carousel">Mobile Carousel</a></b><br>
+      <a href="https://wordpress.org/plugins/openvault-mobile-carousel-for-elementor/"><img src="assets/carousel.png" alt="Mobile Carousel" width="100%"></a><br>
+      <b><a href="https://wordpress.org/plugins/openvault-mobile-carousel-for-elementor/">Mobile Carousel</a></b><br>
       One switch: a grid on desktop becomes a swipeable carousel on mobile.
     </td>
     <td width="50%" valign="top">
