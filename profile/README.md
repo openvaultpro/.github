@@ -22,7 +22,7 @@ Translate a WPML site with Gemini, Claude or OpenAI and your own key instead of 
 
 ## ✦ Elementor V4 add-ons
 
-Built for the new atomic editor. The first five are free on wordpress.org.
+Built for the new atomic editor. All six are free on wordpress.org.
 
 <table>
   <tr>
@@ -56,9 +56,9 @@ Built for the new atomic editor. The first five are free on wordpress.org.
       One switch: a grid on desktop becomes a swipeable carousel on mobile.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/openvaultpro/openvault-ver-mas"><img src="assets/readmore.png" alt="Read More" width="100%"></a><br>
-      <b><a href="https://github.com/openvaultpro/openvault-ver-mas">Read More</a></b><br>
-      Shows the first paragraph of long Elementor texts and a button to read the rest.
+      <a href="https://wordpress.org/plugins/openvault-read-more/"><img src="assets/readmore.png" alt="Read More" width="100%"></a><br>
+      <b><a href="https://wordpress.org/plugins/openvault-read-more/">Read More</a></b><br>
+      Folds long texts behind a button, by paragraphs or lines. Any editor, not only Elementor.
     </td>
   </tr>
 </table>
